@@ -65,7 +65,7 @@
     "@typescript-eslint/eslint-plugin": "^5.47.0",
     "@typescript-eslint/parser": "^5.47.0",
     "@vitejs/plugin-react": "^4.0.0",
-    "axios-mock-adapter": "^1.21.4",
+    "axios-mock-adapter": "^2.1.0",
     "eslint": "^8.43.0",
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-import": "^2.26.0",
