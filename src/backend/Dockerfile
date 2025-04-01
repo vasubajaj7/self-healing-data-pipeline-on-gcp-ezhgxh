@@ -1,5 +1,5 @@
 # Builder stage
-FROM python:3.9-slim AS builder
+FROM python:3.13-slim AS builder
 
 # Set working directory
 WORKDIR /app
@@ -27,7 +27,7 @@ RUN pip install --no-cache-dir --upgrade pip && \
 COPY src/ src/
 
 # Final stage
-FROM python:3.9-slim
+FROM python:3.13-slim
 
 # Set working directory
 WORKDIR /app
