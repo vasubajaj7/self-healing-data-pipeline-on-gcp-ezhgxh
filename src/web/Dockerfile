@@ -1,4 +1,4 @@
-FROM node:16-alpine as build
+FROM node:24-alpine as build
 
 # Set working directory
 WORKDIR /app
